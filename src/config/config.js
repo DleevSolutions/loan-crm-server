@@ -28,7 +28,7 @@ module.exports = {
   port: envVars.PORT,
   localIP: envVars.LOCAL_IP,
   db_config: {
-    dbHost: 'srv2050.hstgr.io',
+    dbHost: 'srv2092.hstgr.io',
     // dbHost: 'localhost',
     dbUser: envVars.DB_USER,
     dbPassword: envVars.DB_PASSWORD,
